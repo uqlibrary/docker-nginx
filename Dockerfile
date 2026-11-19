@@ -1,4 +1,4 @@
-FROM nginx:stable-alpine3.24
+FROM nginx:stable-alpine3.24-slim
 
 RUN \
     # Upgrade
