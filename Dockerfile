@@ -3,8 +3,8 @@ FROM nginx:stable-alpine3.24-slim
 RUN \
     # Upgrade
     apk upgrade --update --no-cache && \
-    # Use Edge for important CVE updates
-    apk add --upgrade --no-cache -X https://dl-cdn.alpinelinux.org/alpine/edge/main busybox busybox-binsh ssl_client
+    # Use 3.25 for important CVE updates
+    apk add --upgrade --no-cache -X https://dl-cdn.alpinelinux.org/alpine/v3.25/main busybox busybox-binsh ssl_client
 
 RUN \
   echo 'fastcgi_param HTTP_PROXY "";' >> /etc/nginx/fastcgi.conf && \
